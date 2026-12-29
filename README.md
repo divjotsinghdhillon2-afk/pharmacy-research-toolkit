@@ -1,25 +1,84 @@
 # Pharmacy Research Toolkit
 
-A dependency-free, browser-based educational toolkit for pharmacy laboratory calculations. Start with `index.html` (no account, API key or internet needed).
+An open-source, dependency-free educational toolkit for pharmacy students, educators and pharmaceutical researchers.
+
+## Live Demo
+
+[Launch Pharmacy Research Toolkit](https://divjotsinghdhillon2-afk.github.io/pharmacy-research-toolkit/)
 
 ## Features
-- Dilution volume and stock solution mass
-- Entrapment efficiency and product recovery
-- Relative centrifugal force calculator
+
+- Dilution and stock solution calculations
+- Entrapment efficiency
+- Product recovery
+- Relative centrifugal force (RCF)
 - Arithmetic mean and sample standard deviation
-- On-page calculation log, CSV export and print
+- Calculation log
+- CSV export and print support
 
-## Example
-Stock concentration 10 mg/mL, target 2 mg/mL, final volume 50 mL: 10 mL stock; prepare to 50 mL final volume.
+## Intended Users
 
-## Tests
-With Node.js installed, run `npm test` (no dependencies).
+- B.Pharm students
+- M.Pharm students
+- PhD scholars
+- Pharmacy educators
+- Pharmaceutical laboratory researchers
 
-## Limitations
-Educational/research arithmetic only. No clinical dosing, protocol validation, experimental evidence, stored patient data or safety certification. The tool does not persist records across reloads. Verify assumptions and units before use.
+## Getting Started
+
+Open the live demo in your browser.
+
+For offline use, download the complete repository and open index.html in a browser.
+
+No account, API key or external dependency is required.
+
+## Calculation Example
+
+- Stock concentration: 10 mg/mL
+- Target concentration: 2 mg/mL
+- Final volume: 50 mL
+- Required stock volume: 10 mL
+
+Prepare to a final volume of 50 mL.
+
+## Testing
+
+With Node.js installed, run:
+
+    npm test
 
 ## Contributing
-Report incorrect calculations with example inputs, expected result and reasoning. Add a test for each correction. MIT license is proposed in the accompanying LICENSE.
 
-## Status
-Initial v0.1.0 prototype; no claim of adoption or external validation.
+Contributions, bug reports and suggestions are welcome.
+
+When reporting a calculation error, include the input values, expected result and supporting reasoning.
+
+Add appropriate tests for calculation corrections.
+
+## Future Development
+
+- Additional pharmaceutical research calculators
+- Improved accessibility and mobile compatibility
+- Expanded calculation examples
+- Additional automated tests
+- Improvements based on genuine user feedback
+
+## Limitations
+
+This project is intended for educational and research arithmetic only, not clinical dosing or validated laboratory protocols.
+
+Verify formulas, units and results independently before use.
+
+Calculation records are not retained after page reload.
+
+## Project Status
+
+Initial v0.1.0 prototype. External validation and wider adoption have not yet been established.
+
+## License
+
+MIT License. See LICENSE for details.
+
+## Maintainer
+
+Divjot Singh
